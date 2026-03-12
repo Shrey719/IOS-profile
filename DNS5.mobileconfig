@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ConsentText</key>
+	<dict>
+		<key>default</key>
+		<string>REQUIRES supervised mode in order for this profile to work.</string>
+	</dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDescription</key>
+			<string>Configures restrictions</string>
+			<key>PayloadDisplayName</key>
+			<string>Restrictions</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.applicationaccess.35E2E2FF-EBDA-49FA-AD0B-0CEBCC21E287</string>
+			<key>PayloadType</key>
+			<string>com.apple.applicationaccess</string>
+			<key>PayloadUUID</key>
+			<string>35E2E2FF-EBDA-49FA-AD0B-0CEBCC21E287</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>allowChat</key>
+			<true/>
+			<key>allowUIConfigurationProfileInstallation</key>
+			<true/>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Enables Adguard DNS as a fallback to mullvad</string>
+	<key>PayloadDisplayName</key>
+	<string>DNS__5_</string>
+	<key>PayloadIdentifier</key>
+	<string>com.appleenterprise.DNS__5_</string>
+	<key>PayloadOrganization</key>
+	<string>@SingleKeycap</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>C717143D-66D9-488D-A71E-8A145C5B11FB</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
